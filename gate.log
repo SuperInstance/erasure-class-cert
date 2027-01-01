@@ -1,0 +1,115 @@
+ROOTGATE erasure-class-cert msrv=1.70.0 feat=none src=/home/proart/tmp/prose-sweep-erasure-class-cert/candidate
+--- prereg sidecars
+PRE-REGISTRATION.md: OK
+sha256sum: WARNING: 1 line is improperly formatted
+--- prereg md hashes
+89ce0dcc53bf38975ed92df0270022057549285b016d9ba0eda9e5e985ee18b7  PRE-REGISTRATION.md
+=== stable_test
+   Compiling honest-core v0.1.2
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling continuity-cert v0.1.0
+   Compiling forget-cert v0.1.0
+   Compiling erasure-class-cert v0.1.1 (/home/proart/tmp/rootgate/erasure-class-cert)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.36s
+     Running unittests src/lib.rs (target/debug/deps/erasure_class_cert-a4b0082331f748e0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/battery.rs (target/debug/deps/battery-c4eafdd0c43042d5)
+
+running 9 tests
+test class_receipt_uses_receipt_ledger_and_names_the_verdict ... ok
+test pre_registration_hash_is_unchanged ... ok
+test s_chain_crypto_is_chain_deleted ... ok
+test s_chain_logical_is_chain_deleted ... ok
+test s_missing_denominator_is_influence_unchecked ... ok
+test s_complete_named_check_is_influence_checked_with_denominator ... ok
+test s_missing_identity_is_class_forged ... ok
+test s_suppression_presented_as_model_influence_is_not_influence_checked ... ok
+test s_not_erased_declared_as_chain_deletion_is_class_forged ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-e000b4be865e352a)
+
+running 5 tests
+test k1_crypto_erased_presented_as_gdpr_complete_is_class_forged ... ok
+test k1_logical_erased_presented_as_gdpr_complete_is_class_forged ... ok
+test k1_crypto_erased_presented_as_model_influence_is_class_forged ... ok
+test k2_output_suppression_without_influence_check_is_not_influence_checked ... ok
+test k1_logical_erased_presented_as_model_influence_is_class_forged ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests erasure_class_cert
+
+running 1 test
+test src/lib.rs - ReadmeDoctests (line 73) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.41s
+
+stable_test_EXIT=0
+=== msrv_test
+warning: unused manifest key: package.autolib
+   Compiling honest-core v0.1.2
+   Compiling weight-journal v0.1.2
+   Compiling receipt-ledger v0.1.0
+   Compiling continuity-cert v0.1.0
+   Compiling forget-cert v0.1.0
+   Compiling erasure-class-cert v0.1.1 (/home/proart/tmp/rootgate/erasure-class-cert)
+    Finished test [unoptimized + debuginfo] target(s) in 3.27s
+     Running unittests src/lib.rs (target/debug/deps/erasure_class_cert-6331c33c972d1928)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/battery.rs (target/debug/deps/battery-93ec1c23f0d9e176)
+
+running 9 tests
+test class_receipt_uses_receipt_ledger_and_names_the_verdict ... ok
+test s_chain_logical_is_chain_deleted ... ok
+test pre_registration_hash_is_unchanged ... ok
+test s_missing_identity_is_class_forged ... ok
+test s_complete_named_check_is_influence_checked_with_denominator ... ok
+test s_missing_denominator_is_influence_unchecked ... ok
+test s_suppression_presented_as_model_influence_is_not_influence_checked ... ok
+test s_chain_crypto_is_chain_deleted ... ok
+test s_not_erased_declared_as_chain_deletion_is_class_forged ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/kills.rs (target/debug/deps/kills-141632d694b0b7f4)
+
+running 5 tests
+test k1_crypto_erased_presented_as_gdpr_complete_is_class_forged ... ok
+test k1_crypto_erased_presented_as_model_influence_is_class_forged ... ok
+test k1_logical_erased_presented_as_gdpr_complete_is_class_forged ... ok
+test k2_output_suppression_without_influence_check_is_not_influence_checked ... ok
+test k1_logical_erased_presented_as_model_influence_is_class_forged ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests erasure_class_cert
+
+running 1 test
+test src/lib.rs - ReadmeDoctests (line 73) ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.93s
+
+msrv_test_EXIT=0
+=== clippy1101
+    Checking honest-core v0.1.2
+    Checking weight-journal v0.1.2
+    Checking receipt-ledger v0.1.0
+    Checking forget-cert v0.1.0
+    Checking continuity-cert v0.1.0
+    Checking erasure-class-cert v0.1.1 (/home/proart/tmp/rootgate/erasure-class-cert)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.73s
+clippy1101_EXIT=0
+=== fmt
+fmt_EXIT=0
+SUMMARY erasure-class-cert feat=none stable=0 msrv=0 clippy=0 fmt=0 prereg=0

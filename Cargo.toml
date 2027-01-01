@@ -1,0 +1,37 @@
+[package]
+name = "erasure-class-cert"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT OR Apache-2.0"
+description = "Certificate that refuses to collapse chain-bound deletion, output suppression, and elimination of a data point's model influence into one verdict."
+repository = "https://github.com/SuperInstance/erasure-class-cert"
+homepage = "https://github.com/SuperInstance/erasure-class-cert"
+readme = "README.md"
+publish = false
+keywords = ["erasure", "gdpr", "unlearning", "certificates", "rights"]
+categories = ["cryptography"]
+exclude = ["target/", "target-msrv/"]
+
+[lib]
+name = "erasure_class_cert"
+path = "src/lib.rs"
+
+[[example]]
+name = "summary"
+path = "examples/summary.rs"
+
+[[test]]
+name = "kills"
+path = "tests/kills.rs"
+
+[[test]]
+name = "battery"
+path = "tests/battery.rs"
+
+[dependencies]
+forget-cert = "=0.1.0"
+receipt-ledger = "=0.1.0"
+honest-core = { version = "=0.1.2", default-features = false }
+continuity-cert = "=0.1.0"
+weight-journal = "=0.1.2"
